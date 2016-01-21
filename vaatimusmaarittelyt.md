@@ -12,11 +12,11 @@ Dokumentin versionumero X.Y
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+PetCapsule Oy
 
 
 
